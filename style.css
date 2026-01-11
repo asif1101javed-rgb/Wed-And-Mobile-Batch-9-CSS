@@ -1,0 +1,78 @@
+ol{
+    /* list-style: disc; */
+    /* list-style-image: url(./Assets/icons/star.png);  */
+    /* list-style-type: decimal-leading-zero; */
+    /* list-style-position: inside; */
+    /* list-style-position: inside ; */
+
+    /* font-style: inside square url(./Assets/icons/star.png); */
+}
+
+table{
+    width: 400px;
+    border: 1px double red;
+    height: 100px;
+    background-color: yellow;
+    empty-cells: hide;
+    /* border-collapse: collapse; */
+    border-radius: 20px;
+    border: 10px double red;
+}
+td{
+    border-top: 1px solid grey;
+    border-left: 1px dotted grey;
+    border-right: 1px dashed grey;
+    border-bottom: 1px double grey;
+    border-radius: 10px ;
+    text-align: center;
+    color: red;
+
+}
+.s1{
+    background-color: aqua;
+}
+.s2{
+    background-color: blue;
+}
+input{
+    width: 300px;
+    background-color: red;
+    box-shadow: 20px 30px 50px grey;
+    color: white;
+    border: 2px solid blue;
+    outline: none;
+    height: 20px;
+    border-radius: 40px;
+    padding-left: 60px;
+   
+    background-size: 5px;
+    background-repeat: no-repeat;
+    background-position: 1px;
+     background-image: url(./Assets/icons/star.png);
+
+}
+
+input:focus{
+    border: 2px solid aqua;
+}
+
+input:hover{
+    border: 2px solid brown;
+}
+
+
+::placeholder{
+    color: white;
+}
+    /* @keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
+
+    div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+} */
